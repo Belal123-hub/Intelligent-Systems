@@ -1,0 +1,21 @@
+{
+  "selected_method": "rrf_ce",
+  "baseline": "dense",
+  "rule": "Highest dev MRR@3, then highest Recall@3, then simpler method",
+  "dev_search_metrics": {
+    "bm25": {
+      "mrr_at_3": 0.7,
+      "recall_at_3": 0.765
+    },
+    "rrf": {
+      "mrr_at_3": 0.747,
+      "recall_at_3": 0.827
+    },
+    "rrf_ce": {
+      "mrr_at_3": 0.797,
+      "recall_at_3": 0.844
+    }
+  },
+  "config_sha256": "bab06b79bdcb7ab4708b80ff2588645a682884552f790f93f9c6caa1ab072ed9",
+  "git_commit": "e011ccc51c05b61a177cf8964b7236a864181b31"
+}
