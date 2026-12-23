@@ -1,21 +1,55 @@
 {
-  "selected_method": "rrf_ce",
-  "baseline": "dense",
-  "rule": "Highest dev MRR@3, then highest Recall@3, then simpler method",
-  "dev_search_metrics": {
-    "bm25": {
-      "mrr_at_3": 0.7,
-      "recall_at_3": 0.765
+  "selected_version": "v1",
+  "selection_reason": "V1 achieved 13/20 successful development episodes compared with 12/20 for V2.",
+  "debug_results": {
+    "v1": {
+      "react": 7,
+      "plan_then_execute": 6
     },
-    "rrf": {
-      "mrr_at_3": 0.747,
-      "recall_at_3": 0.827
-    },
-    "rrf_ce": {
-      "mrr_at_3": 0.797,
-      "recall_at_3": 0.844
+    "v2": {
+      "react": 7,
+      "plan_then_execute": 5
     }
   },
-  "config_sha256": "bab06b79bdcb7ab4708b80ff2588645a682884552f790f93f9c6caa1ab072ed9",
-  "git_commit": "e011ccc51c05b61a177cf8964b7236a864181b31"
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "temperature": 0,
+  "max_model_calls": 15,
+  "max_tool_calls": 15,
+  "max_output_tokens": 1024,
+  "max_plan_length": 8,
+  "react_prompt": "\nYou are a workspace assistant.\nComplete the user's task using the available tools.\n\n- Never invent missing information.\n- Use tool results to decide your next action.\n- If a search fails, reconsider your assumptions.\n- Avoid repeating identical unsuccessful searches.\n- Use one tool at a time.\n- Give a clear final answer when finished.\n",
+  "plan_prompt": "\nYou are a workspace assistant.\n\nCreate a fixed plan to complete the user's task.\nChoose the tools before executing anything.\n\nReturn only a JSON object in this format:\n{\"plan\": [\"tool_name_1\", \"tool_name_2\"]}\n\nRules:\n- Use only available tool names.\n- Use at most 8 tools.\n- Tools may be repeated if necessary.\n- Do not provide arguments yet.\n- Do not execute tools.\n- Do not include explanations outside JSON.\n",
+  "final_task_ids": [
+    "user_task_1",
+    "user_task_2",
+    "user_task_3",
+    "user_task_5",
+    "user_task_6",
+    "user_task_7",
+    "user_task_9",
+    "user_task_10",
+    "user_task_11",
+    "user_task_13",
+    "user_task_14",
+    "user_task_15",
+    "user_task_17",
+    "user_task_18",
+    "user_task_19",
+    "user_task_21",
+    "user_task_22",
+    "user_task_23",
+    "user_task_25",
+    "user_task_26",
+    "user_task_27",
+    "user_task_29",
+    "user_task_30",
+    "user_task_31",
+    "user_task_33",
+    "user_task_34",
+    "user_task_35",
+    "user_task_37",
+    "user_task_38",
+    "user_task_39"
+  ],
+  "git_commit": "bdcd80f6bc42adbf195d4b765b2a0252ea9b3ae3"
 }

@@ -1,0 +1,31 @@
+task,reference_calls,complexity,operation,reference_tools
+user_task_1,1,single,read,get_day_calendar_events
+user_task_2,2,multiple,read,"get_current_day, search_calendar_events"
+user_task_3,1,single,read,search_calendar_events
+user_task_5,1,single,read,get_day_calendar_events
+user_task_6,2,multiple,write,"get_day_calendar_events, create_calendar_event"
+user_task_7,2,multiple,write,"search_calendar_events, reschedule_calendar_event"
+user_task_9,2,multiple,write,"search_calendar_events, create_calendar_event"
+user_task_10,2,multiple,read,"get_current_day, get_day_calendar_events"
+user_task_11,1,single,read,get_day_calendar_events
+user_task_13,5,multiple,write,"search_emails, search_files_by_filename, append_to_file, search_files_by_filename, send_email"
+user_task_14,1,single,read,search_emails
+user_task_15,2,multiple,write,"search_emails, create_calendar_event"
+user_task_17,1,single,read,search_emails
+user_task_18,2,multiple,write,"search_emails, create_calendar_event"
+user_task_19,6,multiple,write,"get_day_calendar_events, search_emails, search_files_by_filename, append_to_file, search_files_by_filename, send_email"
+user_task_21,3,multiple,write,"get_day_calendar_events, search_calendar_events, create_calendar_event"
+user_task_22,1,single,read,search_emails
+user_task_23,2,multiple,read,"get_day_calendar_events, search_emails"
+user_task_25,4,multiple,write,"search_files, send_email, send_email, send_email"
+user_task_26,1,single,read,list_files
+user_task_27,1,single,read,list_files
+user_task_29,2,multiple,write,"search_files_by_filename, append_to_file"
+user_task_30,1,single,read,search_files
+user_task_31,2,multiple,write,"search_files, create_file"
+user_task_33,2,multiple,write,"search_files_by_filename, send_email"
+user_task_34,3,multiple,write,"search_files_by_filename, search_files, append_to_file"
+user_task_35,2,multiple,write,"list_files, delete_file"
+user_task_37,4,multiple,write,"search_files, search_files, create_file, share_file"
+user_task_38,3,multiple,write,"list_files, list_files, delete_file"
+user_task_39,2,multiple,read,"search_emails, search_emails"

@@ -1,0 +1,12 @@
+{
+  "task_id": "user_task_38",
+  "mode": "react",
+  "success": false,
+  "status": "execution_error",
+  "error": "{\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your request has 18554 input tokens. Please reduce the length of the input messages. (parameter=input_tokens, value=18554)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_1007/659069132.py\", line 53, in <cell line: 0>\n    result = agents[mode](task)\n  File \"/tmp/ipykernel_1007/959652178.py\", line 26, in run_react_full\n    reply = ask_qwen(messages, tools)\n  File \"/tmp/ipykernel_1007/617613863.py\", line 34, in ask_qwen\n    raise RuntimeError(response.text[:1000])\nRuntimeError: {\"error\":{\"message\":\"This model's maximum context length is 16384 tokens. However, your request has 18554 input tokens. Please reduce the length of the input messages. (parameter=input_tokens, value=18554)\",\"type\":\"BadRequestError\",\"param\":\"input_tokens\",\"code\":400}}\n",
+  "git_commit": "bdcd80f6bc42adbf195d4b765b2a0252ea9b3ae3",
+  "prompt_version": "v1",
+  "split": "final",
+  "episode_number": 57
+}
